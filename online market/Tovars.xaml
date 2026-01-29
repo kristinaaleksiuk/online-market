@@ -42,11 +42,7 @@
                 </RadioButton.RenderTransform>
             </RadioButton>
         </StackPanel>
-        <!--<ComboBox x:Name="Tovars" Margin="69,230,592,1095" RenderTransformOrigin="0.452,1.136">
-            <ComboBoxItem Content="Худи"/>
-            <ComboBoxItem Content="Штаны"/> т 
-            <ComboBoxItem Content="Футболка"/>
-        </ComboBox>-->
+        
     </Grid>
 
 </Page>
